@@ -1,0 +1,1 @@
+Website content is organised into separate pages: Home, Full Stack Development, HTML, CSS, Bootstrap and JavaScript. The references section has been removed as requested. Every page uses the shared dark theme and footer copyright notice. The Home page includes a name, contact Gmail and message feedback form.
